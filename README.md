@@ -96,3 +96,9 @@ The human implementation estimate is **approximately 5 to 11 developer-months**.
 ## License
 
 Implementation code is intended to use the MIT License. Imported text is handled under its source terms, with the exact license version recorded from source evidence. Media rights remain file-specific. See [LICENSE](LICENSE) and [docs/content/licensing-and-attribution.md](docs/content/licensing-and-attribution.md).
+
+## Dim Sum condition
+
+The dim sum code (the dim sum surprise, its switch and the dim sum release code
+names) can never be turned off and may not be modified, removed or bypassed
+without written permission. See `LICENSE`.
